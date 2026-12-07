@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartPulse Watch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">SmartPulse</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#cta" class="nav-btn">Buy Now</a></li>
+      </ul>
+    </nav>
+    <button class="toggle-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Mode</button>
+  </header>
+
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <h1>Timeless Design. <br>Now for your wrist.</h1>
+      <p>Elevate your everyday performance with SmartPulse—crafted with premium materials and health tracking.</p>
+      <a href="#pricing" class="btn btn-dark">Get Started</a>
+    </div>
+    
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="SmartPulse Watch">
+    </div>
+  </section>
+
+  <section id="features" class="features-section">
+    <h2>Awesome Features</h2>
+    <div class="features-container">
+      
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1510017803434-a899398421b3?auto=format&fit=crop&w=400&q=80" alt="Health Suite">
+        <h3>Health Suite</h3>
+        <p>Continuous heart rate tracking, oxygen saturation checks, and sleep insights.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=400&q=80" alt="Water Resistant">
+        <h3>Water Resistant</h3>
+        <p>Precision-sealed aluminum enclosure tested for up to 50 meters depth.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=400&q=80" alt="Battery">
+        <h3>7-Day Power</h3>
+        <p>Ultra-efficient battery technology giving you 7-day battery endurance.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing-section">
+    <h2>Simple Pricing</h2>
+    <div class="pricing-container">
+      
+      <div class="card">
+        <h3>Classic Edition</h3>
+        <p class="price">$199</p>
+        <p>Silicone Sport Band</p>
+        <p>Standard Health Tracking</p>
+        <p>1-Year Warranty</p>
+        <br>
+        <a href="#cta" class="btn btn-outline">Select Plan</a>
+      </div>
+
+      <div class="card popular">
+        <h3>Pro Edition</h3>
+        <p class="price">$299</p>
+        <p>Leather/Metal Band</p>
+        <p>Advanced Health Suite</p>
+        <p>2-Year Warranty</p>
+        <br>
+        <a href="#cta" class="btn btn-dark">Select Plan</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="cta" class="cta-section">
+    <div class="card cta-box">
+      <h2>Ready to Upgrade?</h2>
+      <p>Order today and enjoy free worldwide express shipping.</p>
+      <br>
+      <a href="#" class="btn btn-dark">Order SmartPulse Now</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 SmartPulse Inc. All rights reserved.</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FAF4EB;
+  color: #1A1817;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+p {
+  color: #5C544D;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: #FAF4EB;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #5C544D;
+}
+
+.nav-btn {
+  background-color: #1A1817;
+  color: #FFFFFF;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.toggle-btn {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #1A1817;
+  background-color: transparent;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-dark {
+  background-color: #1A1817;
+  color: #FFFFFF;
+}
+
+.btn-outline {
+  border: 1px solid #1A1817;
+  color: #1A1817;
+}
+
+.card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8DFD5;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 8%;
+  gap: 30px;
+  text-align: left;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+}
+
+.features-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.features-container .card {
+  width: 300px;
+  text-align: left;
+}
+
+.features-container img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.features-container h3 {
+  margin-bottom: 10px;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pricing-container .card {
+  width: 280px;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #1A1817;
+  margin: 10px 0;
+}
+
+.card.popular {
+  border: 2px solid #1A1817;
+}
+
+.cta-box {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid #E8DFD5;
+}
+
+body.dark-mode {
+  background-color: #181614;
+  color: #FAF4EB;
+}
+
+body.dark-mode p,
+body.dark-mode .nav-links a {
+  color: #BAAF9E;
+}
+
+body.dark-mode .navbar {
+  background-color: #181614;
+}
+
+body.dark-mode .card {
+  background-color: #24211E;
+  border-color: #383430;
+}
+
+body.dark-mode .price {
+  color: #FAF4EB;
+}
+
+body.dark-mode .card.popular {
+  border-color: #8B4533;
+}
+
+body.dark-mode .btn-dark,
+body.dark-mode .nav-btn {
+  background-color: #FAF4EB;
+  color: #181614;
+}
+
+body.dark-mode .btn-outline,
+body.dark-mode .toggle-btn {
+  border-color: #FAF4EB;
+  color: #FAF4EB;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .features-container,
+  .pricing-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
